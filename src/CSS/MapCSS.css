@@ -1,0 +1,45 @@
+.map-div {
+    width: 100%;
+    height: 100vh;
+    border: 2px solid var(--tac-border);
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px rgba(74, 222, 128, 0.08);
+    overflow: hidden;
+}
+
+.matched-plane-marker {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(34, 197, 94, 0.25);
+    border: 3px solid #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 14px rgba(34, 197, 94, 0.9);
+}
+
+.plane-marker {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plane-marker img,
+.matched-plane-marker img {
+    transform-origin: center center;
+    transition: transform 0.4s ease;
+}
+
+.plane-marker img {
+    width: 32px;
+    height: 32px;
+}
+
+.matched-plane-marker img {
+    width: 28px;
+    height: 28px;
+    filter: hue-rotate(95deg) saturate(2.8) brightness(1.1);
+}

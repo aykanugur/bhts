@@ -1,0 +1,60 @@
+:root {
+    --app-header-height: 64px;
+    --app-footer-height: 72px;
+    --app-shell-z: 1300;
+    --tac-bg: #0f1410;
+    --tac-panel: #151c16;
+    --tac-border: #2d3b2f;
+    --tac-accent: #4ade80;
+    --tac-muted: #8fa892;
+    --tac-map-bg: #1a211c;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.mapContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--tac-map-bg);
+    padding-top: var(--app-header-height);
+}
+
+.Footer {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: var(--app-shell-z);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    pointer-events: none;
+    background: none;
+    border: none;
+    min-height: 0;
+}
+
+.Footer > * {
+    flex-shrink: 0;
+}
+
+.Header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--app-header-height);
+    width: 100%;
+    z-index: var(--app-shell-z);
+}
